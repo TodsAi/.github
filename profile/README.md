@@ -7,7 +7,7 @@
 
 ### Applied AI systems and custom software
 
-[todsai.com](https://todsai.com) · [office@todsai.com](mailto:office@todsai.com) · [LinkedIn](https://www.linkedin.com/company/todsai) · [X](https://x.com/todsaiLLC)
+[todsai.com](https://todsai.com) · [office@todsai.com](mailto:office@todsai.com) · [LinkedIn](https://www.linkedin.com/company/todsai) · [@todsaiLLC on X](https://x.com/todsaiLLC)
 
 </div>
 
@@ -33,7 +33,7 @@ These are run or published by **Nepal Get Online Pvt. Ltd.**, a separate company
 | [nepalgetonline.com](https://nepalgetonline.com) | Websites, apps and software for businesses in Nepal |
 | [Hugging Face](https://huggingface.co/nepalgetonline) | Six open-weight Nepali models: language, speech, documents and search |
 | [academynepal.com](https://academynepal.com) | Free job-skills lessons in English and Nepali |
-| [easynepal.com](https://easynepal.com) | EasyNepal. TodsAI LLC builds and publishes its [iPhone and Android apps](https://easynepal.com/privacy) |
+| [easynepal.com](https://easynepal.com) | EasyNepal. TodsAI LLC builds and publishes its iPhone and Android apps ([privacy policy](https://easynepal.com/privacy)) |
 
 <div align="center">
 <sub>TodsAI LLC · Wyoming, USA · Working worldwide</sub>
